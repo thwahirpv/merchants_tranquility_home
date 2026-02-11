@@ -31,7 +31,7 @@ export default function Hero() {
 
             {/* Content */}
             <div className="relative z-20 px-6  max-w-[1000px] mx-auto text-white flex flex-col items-center gap-4">
-                <motion.div
+                <motion.h1
                     variants={fadeUp}
                     initial="hidden"
                     animate="visible"
@@ -39,13 +39,13 @@ export default function Hero() {
                 >
                     <Image
                         src="/assets/logo_onlytext.png"
-                        alt="Merchant's Tranquility Home"
+                        alt="Merchant's Tranquility Home - 2BHK Private Villa in Wayanad"
                         width={800}
                         height={100}
                         className="w-full h-auto drop-shadow-md"
                         priority
                     />
-                </motion.div>
+                </motion.h1>
 
                 <motion.p
                     variants={fadeUp}

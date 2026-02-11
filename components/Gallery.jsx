@@ -57,6 +57,7 @@ export default function Gallery() {
                     {["all", "image", "video"].map((type) => (
                         <button
                             key={type}
+                            aria-label={`Filter by ${type}`}
                             onClick={() => {
                                 setFilter(type);
                                 setVisibleCount(6); // Reset visible count on filter change
@@ -76,7 +77,7 @@ export default function Gallery() {
                 {/* Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {visibleMedia.map((item, index) => (
-                        <div
+                        <figure
                             key={`${item.src}-${index}`}
                             className="relative rounded-2xl overflow-hidden aspect-[4/3] shadow-sm hover:shadow-xl transition-all duration-300 group cursor-pointer bg-gray-200"
                             onClick={() => openLightbox(index)}
@@ -111,7 +112,7 @@ export default function Gallery() {
                                     </div>
                                 </div>
                             )}
-                        </div>
+                        </figure>
                     ))}
                 </div>
 
@@ -119,7 +120,7 @@ export default function Gallery() {
                 <div className="mt-12 flex justify-center gap-4">
                     {visibleCount < filteredMedia.length && (
                         <Button variant="outline" onClick={handleLoadMore} className="flex items-center">
-                            <Plus size={18} /> 
+                            <Plus size={18} />
                         </Button>
                     )}
                     {visibleCount > 6 && (

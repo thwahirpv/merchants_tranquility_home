@@ -33,4 +33,31 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## SEO Implementation
+
+This project includes comprehensive technical SEO optimizations:
+
+### 1. Global Metadata (Next.js Metadata API)
+- **Title & Description**: Optimized for "Homestay in Wayanad", "2BHK Villa", "Vythiri".
+- **Open Graph & Twitter Cards**: Configured for social sharing with a custom OG image.
+- **Canonical URL**: Set to `https://merchantshome.in`.
+- **Geo-Tags**: Localized for Wayanad, Kerala (IN-KL).
+
+### 2. Structured Data (JSON-LD)
+- **LodgingBusiness Schema**: Full details including name, address, rating, and price range.
+- **FAQPage Schema**: Dynamically generated from the FAQ content.
+
+### 3. Crawlability
+- **robots.txt**: Configured to allow crawling of all pages (disallowing `/api/`).
+- **sitemap.xml**: Auto-generated sitemap at `/sitemap.xml`.
+
+### 4. Semantic HTML & Accessibility
+- **Heading Hierarchy**: Proper usage of `<h1>` (Hero) and `<h2>` (Sections).
+- **Semantic Tags**: Usage of `<header>`, `<nav>`, `<main>`, `<footer>`, `<figure>`, `<article>`.
+- **ARIA Labels**: Added to navigation, buttons, and social links for better accessibility.
+- **Image optimization**: All images use `next/image` with descriptive `alt` text.
+
+### 5. Performance
+- **Local Fonts**: Google Fonts (`Cormorant Garamond`, `Manrope`) are self-hosted using `next/font/local` to eliminate external blocking resources.
+- **Image Loading**: Critical images (Hero, Logo) use `priority` loading.

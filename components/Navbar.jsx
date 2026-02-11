@@ -22,7 +22,7 @@ export default function Navbar() {
     }, []);
 
     return (
-        <motion.nav
+        <motion.header
             initial={{ y: -100 }}
             animate={{ y: 0 }}
             transition={{ duration: 0.8, ease: [0.4, 0, 0.2, 1] }}
@@ -49,7 +49,7 @@ export default function Navbar() {
                 </Link>
 
                 {/* Desktop Menu */}
-                <div className="hidden md:flex gap-7">
+                <nav className="hidden md:flex gap-7" aria-label="Main Navigation">
                     {NAV_LINKS.map((link) => (
                         <Link
                             key={link.key}
@@ -63,7 +63,7 @@ export default function Navbar() {
                             <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover:w-full" />
                         </Link>
                     ))}
-                </div>
+                </nav>
 
                 {/* Mobile Menu Button */}
                 <button
@@ -96,6 +96,6 @@ export default function Navbar() {
                     </motion.div>
                 )}
             </AnimatePresence>
-        </motion.nav>
+        </motion.header>
     );
 }
