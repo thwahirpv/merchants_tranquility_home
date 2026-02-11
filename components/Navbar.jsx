@@ -28,7 +28,11 @@ export default function Navbar() {
             transition={{ duration: 0.8, ease: [0.4, 0, 0.2, 1] }}
             className={cn(
                 "fixed top-0 left-0 right-0 z-50 transition-all duration-300 h-[88px] flex items-center px-6 md:px-12 lg:px-16",
-                scrolled ? "bg-background/95 backdrop-blur-sm shadow-md" : "bg-transparent"
+                mobileMenuOpen
+                    ? "bg-background shadow-md"
+                    : scrolled
+                        ? "bg-background/95 backdrop-blur-sm shadow-md"
+                        : "bg-transparent"
             )}
         >
             <div className="w-full max-w-[1200px] mx-auto flex justify-between items-center">

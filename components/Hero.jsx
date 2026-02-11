@@ -30,22 +30,29 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-black/60 z-10" />
 
             {/* Content */}
-            <div className="relative z-20 px-6 max-w-[1000px] mx-auto text-white flex flex-col items-center gap-6">
-                <motion.h1
+            <div className="relative z-20 px-6  max-w-[1000px] mx-auto text-white flex flex-col items-center gap-4">
+                <motion.div
                     variants={fadeUp}
                     initial="hidden"
                     animate="visible"
-                    className="font-heading text-[36px] md:text-[48px] lg:text-[64px] font-semibold leading-[1.1] tracking-tight drop-shadow-md text-balance"
+                    className="w-full max-w-[600px] md:max-w-[850px] lg:max-w-[900px] relative"
                 >
-                    Merchant&apos;s Tranquility Home
-                </motion.h1>
+                    <Image
+                        src="/assets/logo_onlytext.png"
+                        alt="Merchant's Tranquility Home"
+                        width={800}
+                        height={100}
+                        className="w-full h-auto drop-shadow-md"
+                        priority
+                    />
+                </motion.div>
 
                 <motion.p
                     variants={fadeUp}
                     initial="hidden"
                     animate="visible"
                     transition={{ delay: 0.2 }}
-                    className="font-body text-[18px] md:text-[20px] font-normal leading-[1.6] opacity-90 max-w-2xl text-balance"
+                    className="font-body text-sm md:text-[20px] font-normal leading-[1.6] opacity-90 max-w-2xl text-balance"
                 >
                     A Serene Homestay in the Heart of Wayanad
                 </motion.p>
@@ -55,7 +62,7 @@ export default function Hero() {
                     initial="hidden"
                     animate="visible"
                     transition={{ delay: 0.4 }}
-                    className="mt-4"
+                    className="mt-2"
                 >
                     <Button onClick={() => window.open("https://wa.me/9196633 13928", "_blank")}>
                         Book Your Stay

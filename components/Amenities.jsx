@@ -21,7 +21,7 @@ export default function Amenities() {
                     initial="hidden"
                     whileInView="visible"
                     viewport={{ once: true, amount: 0.1 }}
-                    className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+                    className="flex flex-wrap justify-center gap-8"
                 >
                     {AMENITIES.map((amenity, index) => {
                         const Icon = LucideIcons[amenity.icon] || LucideIcons.HelpCircle;
@@ -30,7 +30,7 @@ export default function Amenities() {
                             <motion.div
                                 key={index}
                                 variants={fadeUp}
-                                className="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center gap-4 group border border-transparent hover:border-accent/20"
+                                className="w-full md:w-[calc(50%-1rem)] lg:w-[calc(33.33%-1.34rem)] bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center gap-4 group border border-transparent hover:border-accent/20"
                             >
                                 <div className="p-4 rounded-full bg-secondary/10 text-secondary group-hover:bg-accent group-hover:text-white transition-colors duration-300">
                                     <Icon size={32} strokeWidth={1.5} />

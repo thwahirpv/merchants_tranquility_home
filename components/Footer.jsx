@@ -61,8 +61,8 @@ export default function Footer() {
                             </div>
                             <div className="flex items-center gap-3">
                                 <Mail size={20} className="text-secondary shrink-0" />
-                                <a href="mailto:merchantstranquilityhomes@hotmail.com" className="hover:text-accent transition-colors">
-                                    merchantstranquilityhomes@hotmail.com
+                                <a href="mailto:merchantstranquilityhome@gmail.com" className="hover:text-accent transition-colors">
+                                    merchantstranquilityhome@gmail.com
                                 </a>
                             </div>
                         </div>

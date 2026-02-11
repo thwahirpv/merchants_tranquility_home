@@ -46,9 +46,9 @@ export default function Accordion({ items, className }) {
                                 transition={{ duration: 0.3, ease: [0.4, 0, 0.2, 1] }}
                                 className="overflow-hidden"
                             >
-                                <p className="font-body text-[16px] text-text/80 leading-[1.7] py-2">
+                                <div className="font-body text-[16px] text-text/80 leading-[1.7] py-2">
                                     {item.answer || item.content || item.text}
-                                </p>
+                                </div>
                                 {/* Render rating if available (for Reviews) */}
                                 {item.rating && (
                                     <div className="flex gap-1 mt-2 mb-2 text-accent">

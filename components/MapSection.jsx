@@ -50,8 +50,8 @@ export default function MapSection() {
 
                             <div className="flex items-center gap-4">
                                 <Mail className="text-secondary shrink-0" size={24} />
-                                <a href="mailto:merchantstranquilityhomes@hotmail.com" className="font-body text-[16px] text-text/80 hover:text-accent transition-colors">
-                                    merchantstranquilityhomes@hotmail.com
+                                <a href="mailto:merchantstranquilityhome@gmail.com" className="font-body text-[16px] text-text/80 hover:text-accent transition-colors">
+                                    merchantstranquilityhome@gmail.com
                                 </a>
                             </div>
                         </div>
